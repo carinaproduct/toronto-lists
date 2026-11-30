@@ -4,6 +4,8 @@ Submission form for a weekly list of in-person Toronto tech events posted on X
 ([@carinaproduct](https://x.com/carinaproduct)). Modelled on Michelle Fang's SF
 events form.
 
+**Working on this repo (person or bot)? Start with [AGENTS.md](AGENTS.md).** It covers the weekly flow, data, curation rules, thread format, secrets and known issues. Carina's company watch-list is in [events/companies.md](events/companies.md).
+
 ## Pages
 
 - `/` — the public submission form (link this from X)
