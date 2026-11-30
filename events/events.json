@@ -3187,6 +3187,42 @@
   ]
  },
  {
+  "key": "eventbrite:2003986882712",
+  "date": "2026-11-30",
+  "time": "9:00 AM",
+  "name": "FutureWave 2026",
+  "venue": "Northeastern University, Toronto Campus, 375 Queen Street West, Toronto, ON M5V 2A5",
+  "url": "https://www.eventbrite.ca/e/futurewave-2026-tickets-2003986882712",
+  "x_handles": [],
+  "category": "other-tech",
+  "pick": false,
+  "why": "FutureWave day on Canada's tech workforce at Northeastern Toronto.",
+  "price": "",
+  "sources": [
+   "Eventbrite"
+  ]
+ },
+ {
+  "key": "https://luma.com/og0rsa52",
+  "date": "2026-11-30",
+  "time": "5:30 PM",
+  "name": "Grok Bot Hackathon Toronto - November",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/og0rsa52",
+  "x_handles": [
+   "10xintensity",
+   "NeeravMakwana",
+   "jiaminghuang99"
+  ],
+  "category": "AI",
+  "pick": false,
+  "why": "Monthly Grok Bot hackathon meetup; bring a laptop (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
   "key": "https://luma.com/0ut2barb",
   "date": "2026-11-30",
   "time": "6:00 PM",
@@ -3198,8 +3234,148 @@
   ],
   "category": "startups",
   "pick": false,
-  "why": "5 to 9 Society fireside; guest TBA ($150).",
+  "why": "5 to 9 Society fireside; guest TBA ($150). Sold out at last check.",
   "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/Community-Leader-Roundtable-11",
+  "date": "2026-11-30",
+  "time": "6:00 PM",
+  "name": "Community Leader Roundtable #11",
+  "venue": "Industrious, 30 Adelaide St E 12th Floor, Toronto, ON M5C 2C5, Canada",
+  "url": "https://luma.com/Community-Leader-Roundtable-11",
+  "x_handles": [
+   "xpraktikai",
+   "ziggzager"
+  ],
+  "category": "startups",
+  "pick": false,
+  "why": "SUPERCOLLIDER working dinner for Toronto community organizers (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/oui67kgf",
+  "date": "2026-11-30",
+  "time": "6:00 PM",
+  "name": "Infra AI Dinner Series",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/oui67kgf",
+  "x_handles": [
+   "NimaMirpourian"
+  ],
+  "category": "AI",
+  "pick": false,
+  "why": "First small Infra AI dinner for people building AI infrastructure (approval required). Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/10qtpnsl",
+  "date": "2026-11-30",
+  "time": "6:00 PM",
+  "name": "Sip & Scale: Women in GTM",
+  "venue": "Intuit Canada, 8 Spadina Ave. Ste 1900, Toronto, ON M5V 0S8, Canada",
+  "url": "https://luma.com/10qtpnsl",
+  "x_handles": [],
+  "category": "product",
+  "pick": false,
+  "why": "Sip & Scale evening for women in GTM at Intuit. Sold out at last check (waitlist).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://www.meetup.com/meetup-group-lgybodvb/events/317289843",
+  "date": "2026-12-01",
+  "time": "5:00 PM",
+  "name": "🚀 AWS re:Invent 2026 Watch Party — Learn, Connect & Build Together!",
+  "venue": "4180 Duke of York Boulevard, 4180 Duke of York Blvd, Mississauga, ON L5B 3W3, Canada, Mississauga",
+  "url": "https://www.meetup.com/meetup-group-lgybodvb/events/317289843/",
+  "x_handles": [],
+  "category": "dev",
+  "pick": false,
+  "why": "AWS re:Invent watch party in Mississauga.",
+  "price": "",
+  "sources": [
+   "Meetup"
+  ]
+ },
+ {
+  "key": "https://luma.com/u96czfi8",
+  "date": "2026-12-01",
+  "time": "6:00 PM",
+  "name": "BitDevs Toronto",
+  "venue": "600 Bay Street, 600 Bay St., Toronto, ON M5G 0B4, Canada",
+  "url": "https://luma.com/u96czfi8",
+  "x_handles": [
+   "BitDevsToronto"
+  ],
+  "category": "dev",
+  "pick": false,
+  "why": "BitDevs Toronto technical discussion of Bitcoin research and development.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/5ihrgof0",
+  "date": "2026-12-01",
+  "time": "6:00 PM",
+  "name": "Building AI Applications at Scale (Toronto)",
+  "venue": "Startuptive, 123 Edward St Ste 205, Toronto, ON M5G 1E2, Canada",
+  "url": "https://luma.com/5ihrgof0",
+  "x_handles": [
+   "grafana"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "Engineers from Grafana Labs and Altinity on architectures behind production AI apps. Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/canadian-rocketships-dec-1-2026",
+  "date": "2026-12-01",
+  "time": "6:00 PM",
+  "name": "TechTO Canadian Rocketships 2026",
+  "venue": "Toronto City Hall, 100 Queen St W, Toronto, ON M5H 2N2, Canada",
+  "url": "https://luma.com/canadian-rocketships-dec-1-2026",
+  "x_handles": [
+   "TechTO",
+   "techto"
+  ],
+  "category": "startups",
+  "pick": true,
+  "why": "TechTO's annual Canadian Rocketships night at City Hall (paid).",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/ifbwc4pd",
+  "date": "2026-12-01",
+  "time": "7:00 PM",
+  "name": "ProductTank Toronto Year-End Social - December 1",
+  "venue": "Steadfast Brewing Company, 301 Lansdowne Ave, Toronto, ON M6K 2W5, Canada",
+  "url": "https://luma.com/ifbwc4pd",
+  "x_handles": [],
+  "category": "product",
+  "pick": false,
+  "why": "ProductTank Toronto (Mind the Product) year-end social (approval required).",
+  "price": "Free",
   "sources": [
    "Luma"
   ]
@@ -3223,6 +3399,110 @@
   ]
  },
  {
+  "key": "eventbrite:2003932163044",
+  "date": "2026-12-02",
+  "time": "4:00 PM",
+  "name": "Platform Extractivism: Book Talk with Julián Posada",
+  "venue": "Massey College, 4 Devonshire Place, Toronto, ON M5S 2E1",
+  "url": "https://www.eventbrite.com/e/platform-extractivism-book-talk-with-julian-posada-tickets-2003932163044",
+  "x_handles": [],
+  "category": "AI",
+  "pick": false,
+  "why": "U of T book talk on Platform Extractivism and the data workers behind AI.",
+  "price": "",
+  "sources": [
+   "Eventbrite"
+  ]
+ },
+ {
+  "key": "https://luma.com/builder-jhrr",
+  "date": "2026-12-02",
+  "time": "5:00 PM",
+  "name": "Builder Hour: GadgetForge",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/builder-jhrr",
+  "x_handles": [
+   "sojoodi"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "Builder Hour hands-on session with GadgetForge for engineers working with AI in real systems (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/36hmrllq",
+  "date": "2026-12-02",
+  "time": "5:00 PM",
+  "name": "Women Applying AI Live - Toronto Meet-Up",
+  "venue": "Function Bar + Kitchen, 2291 Yonge St, Old Toronto, ON M4P 2C6, Canada",
+  "url": "https://luma.com/36hmrllq",
+  "x_handles": [],
+  "category": "AI",
+  "pick": false,
+  "why": "Women Applying AI casual drop-in meetup. Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/fvqoyhhx",
+  "date": "2026-12-02",
+  "time": "5:30 PM",
+  "name": "GTM North x SDR Leaders of USA - Speed Coaching",
+  "venue": "185 Spadina Ave., Toronto, ON M5T 2V3, Canada",
+  "url": "https://luma.com/fvqoyhhx",
+  "x_handles": [
+   "AryanMalhotra17",
+   "JonTjoandi",
+   "sdrleaders"
+  ],
+  "category": "product",
+  "pick": false,
+  "why": "GTM North speed coaching for SDRs and SDR managers (approval required).",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/t5uh3an6",
+  "date": "2026-12-02",
+  "time": "5:30 PM",
+  "name": "Health2Tech Toronto, December 2, 2026",
+  "venue": "Goodmans LLP, 333 Bay St. #3400, Toronto, ON M5H 2R2, Canada",
+  "url": "https://luma.com/t5uh3an6",
+  "x_handles": [
+   "AlexKoshykov"
+  ],
+  "category": "other-tech",
+  "pick": false,
+  "why": "Health2Tech digital health meetup at Goodmans (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://www.mnp.ca/en/insights/directory/tech-the-halls-the-toronto-technology-premier-event",
+  "date": "2026-12-02",
+  "time": "5:30 PM",
+  "name": "Tech the Halls: Toronto Technology Holiday Event",
+  "venue": "161 Bay Street, Toronto",
+  "url": "https://www.mnp.ca/en/insights/directory/tech-the-halls-the-toronto-technology-premier-event",
+  "x_handles": [],
+  "category": "other-tech",
+  "pick": false,
+  "why": "MNP's annual holiday networking night for Toronto tech businesses and investors, 5:30-9:30 PM; registration closes Dec 1.",
+  "price": "",
+  "sources": [
+   "web search"
+  ]
+ },
+ {
   "key": "https://luma.com/pro5fo5a",
   "date": "2026-12-02",
   "time": "6:00 PM",
@@ -3241,9 +3521,217 @@
   ]
  },
  {
+  "key": "https://luma.com/ldug9dum",
+  "date": "2026-12-02",
+  "time": "6:00 PM",
+  "name": "Toronto Robotics Night: Looking Ahead to 2027",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/ldug9dum",
+  "x_handles": [
+   "bageldotcom",
+   "bidhan",
+   "mirimayer"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "Bagel Labs evening on physical AI and robotics heading into 2027 (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/sjjctivh",
+  "date": "2026-12-02",
+  "time": "6:00 PM",
+  "name": "Toronto Tech Christmas Party 2026: AI • Defence • Crypto | Connect. Celebrate. Build.",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/sjjctivh",
+  "x_handles": [
+   "dao_toronto"
+  ],
+  "category": "other-tech",
+  "pick": false,
+  "why": "Toronto DAO's annual tech Christmas party across AI, defence and crypto (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/hdyaysg0",
+  "date": "2026-12-02",
+  "time": "6:00 PM",
+  "name": "Well Fed: Woven End of Year Celebration",
+  "venue": "400 University Ave, Toronto, ON M5G 1S5, Canada",
+  "url": "https://luma.com/hdyaysg0",
+  "x_handles": [],
+  "category": "AI",
+  "pick": false,
+  "why": "Woven year-end private chef dinner for women in data and AI (paid).",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/bh397kow",
+  "date": "2026-12-02",
+  "time": "7:00 PM",
+  "name": "Show & Tell: Physical Computing",
+  "venue": "New Stadium, 83 Walnut Ave, Toronto, ON M5V 2S1, Canada",
+  "url": "https://luma.com/bh397kow",
+  "x_handles": [
+   "newsystems_"
+  ],
+  "category": "design",
+  "pick": false,
+  "why": "Show and tell of creative coding and physical computing work at New Stadium.",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/dkgrz7yg",
+  "date": "2026-12-03",
+  "time": "9:30 AM",
+  "name": "AMA (Ask Me Anything) | Toronto",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/dkgrz7yg",
+  "x_handles": [],
+  "category": "VC",
+  "pick": false,
+  "why": "Spring fundraising AMA with an investment associate.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/5j42ts6d",
+  "date": "2026-12-03",
+  "time": "12:00 PM",
+  "name": "Ready, Set, Shop - a private lunch with TikTok",
+  "venue": "Trapezi Private Dining, 88 Ossington Ave Second Floor, Toronto, ON M6J 2Z4, Canada",
+  "url": "https://luma.com/5j42ts6d",
+  "x_handles": [],
+  "category": "product",
+  "pick": false,
+  "why": "HER In Focus private lunch with TikTok on selling through TikTok Shop (30 seats, approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/f52u9786",
+  "date": "2026-12-03",
+  "time": "5:00 PM",
+  "name": "EmpowHER 2026: Showcase Day",
+  "venue": "Mississauga, Ontario",
+  "url": "https://luma.com/f52u9786",
+  "x_handles": [],
+  "category": "startups",
+  "pick": false,
+  "why": "EmpowHER Tech Launchpad showcase of women-led startups (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/wpot5nm3",
+  "date": "2026-12-03",
+  "time": "5:30 PM",
+  "name": "AI for Business Oakville Meetup",
+  "venue": "295 Robinson St, Oakville, ON L6J 1G7, Canada",
+  "url": "https://luma.com/wpot5nm3",
+  "x_handles": [
+   "kowalcg"
+  ],
+  "category": "AI",
+  "pick": false,
+  "why": "Practical AI for small business evening in Oakville. Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/xyhltumb",
+  "date": "2026-12-03",
+  "time": "5:30 PM",
+  "name": "Clay in Toronto: GTM Group Therapy + Holiday Social",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/xyhltumb",
+  "x_handles": [
+   "clay"
+  ],
+  "category": "product",
+  "pick": true,
+  "why": "Clay Club GTM peer clinic plus holiday social (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/tlirl-robotic-demo",
+  "date": "2026-12-03",
+  "time": "5:30 PM",
+  "name": "TL/IRL: Robotics Demo Night & Social [Georgian Transferred Learnings x Toronto Robot Club]",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/tlirl-robotic-demo",
+  "x_handles": [
+   "azin_asg"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "Georgian's Transferred Learnings and Toronto Robot Club robotics demo night and social (approval required). Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/ws58vog3",
+  "date": "2026-12-03",
+  "time": "6:00 PM",
+  "name": "Hello World #1: A night of music, essays, poetry, and art about what it means to be a human in an artificial age",
+  "venue": "Danu Social House, 1237 Queen St W, Toronto, ON M6K 1L4, Canada",
+  "url": "https://luma.com/ws58vog3",
+  "x_handles": [
+   "cicilaps"
+  ],
+  "category": "AI",
+  "pick": false,
+  "why": "TAISCH art night on being human in an age of AI.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/zlaaelz6",
+  "date": "2026-12-03",
+  "time": "6:00 PM",
+  "name": "Ideogram Community Hackathon",
+  "venue": "Ideogram AI, 320 Bay St. Ste 700, Toronto, ON M5H 4A6, Canada",
+  "url": "https://luma.com/zlaaelz6",
+  "x_handles": [],
+  "category": "AI",
+  "pick": true,
+  "why": "Ideogram team's community hackathon at their Bay St office. Sold out at last check (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
   "key": "https://luma.com/6wd7mggt",
   "date": "2026-12-04",
-  "time": "10:00 AM",
+  "time": "9:00 AM",
   "name": "AI Builder Café: Build Your AI Revenue & Operations Team",
   "venue": "901 King St W, Toronto, ON M5V 3H5 (Old Toronto)",
   "url": "https://luma.com/6wd7mggt",
@@ -3256,6 +3744,92 @@
   "price": "",
   "sources": [
    "Luma"
+  ]
+ },
+ {
+  "key": "eventbrite:2004089316093",
+  "date": "2026-12-04",
+  "time": "9:00 AM",
+  "name": "2026 SRI Graduate Symposium",
+  "venue": "U of T: Schwartz Reisman Innovation Campus, 108 College Street, Toronto, ON M5G 0C6",
+  "url": "https://www.eventbrite.ca/e/2026-sri-graduate-symposium-tickets-2004089316093",
+  "x_handles": [],
+  "category": "AI",
+  "pick": false,
+  "why": "Schwartz Reisman graduate symposium on how AI reshapes society.",
+  "price": "",
+  "sources": [
+   "Eventbrite"
+  ]
+ },
+ {
+  "key": "https://luma.com/vrbsx8ml",
+  "date": "2026-12-04",
+  "time": "6:00 PM",
+  "name": "Tech Toy Drive Holiday Party: Toronto 🎁 Presented by Startup Ecosystem Canada",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/vrbsx8ml",
+  "x_handles": [],
+  "category": "startups",
+  "pick": false,
+  "why": "Startup Ecosystem Canada's annual holiday party and tech toy drive (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/hackaistan",
+  "date": "2026-12-04",
+  "time": "8:00 PM",
+  "name": "HackAI Toronto @ StanHQ",
+  "venue": "100 Queens Quay East, 100 Queens Quay E, Toronto, ON M5E 1Y3, Canada",
+  "url": "https://luma.com/hackaistan",
+  "x_handles": [
+   "jaychopra_",
+   "stanleybystan"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "Stan's HackAI weekend for 60 builders, with $25K in prizes. Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/o8vtmi41",
+  "date": "2026-12-05",
+  "time": "10:00 AM",
+  "name": "Antler x Medina: Harness Hackathon & Recruiting Event",
+  "venue": "214 King St W, Toronto, ON M5H 3S6, Canada",
+  "url": "https://luma.com/o8vtmi41",
+  "x_handles": [
+   "antlercanada",
+   "p2builds"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "Antler Canada x Medina hackathon on agent harnesses and agentic coding, plus recruiting (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "eventbrite:2003967514782",
+  "date": "2026-12-05",
+  "time": "10:00 AM",
+  "name": "World of Commodore 2026",
+  "venue": "Four Points by Sheraton Toronto Mississauga, 6090 Dixie Road, Mississauga, ON L5T 1A6",
+  "url": "https://www.eventbrite.ca/e/world-of-commodore-2026-tickets-2003967514782",
+  "x_handles": [],
+  "category": "other-tech",
+  "pick": false,
+  "why": "Annual classic Commodore computer gathering in Mississauga.",
+  "price": "",
+  "sources": [
+   "Eventbrite"
   ]
  },
  {
@@ -3275,6 +3849,41 @@
   ]
  },
  {
+  "key": "https://luma.com/xx39giw2",
+  "date": "2026-12-05",
+  "time": "12:00 PM",
+  "name": "GenTO: Toronto AI Film Festival",
+  "venue": "Innis Town Hall, 2 Sussex Ave, Toronto, ON M5S 1J5, Canada",
+  "url": "https://luma.com/xx39giw2",
+  "x_handles": [
+   "sweatyanson",
+   "wilfredlee"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "GenTO, a full-day AI film festival with screenings and panels on AI storytelling, presented by Magnific.",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "eventbrite:2004871476556",
+  "date": "2026-12-05",
+  "time": "5:00 PM",
+  "name": "TECH & BUSINESS SUMMIT | by UIBC",
+  "venue": "St. Volodymyr Institute, 620 Spadina Avenue, Toronto, ON M5S 2H4",
+  "url": "https://www.eventbrite.ca/e/tech-business-summit-by-uibc-tickets-2004871476556",
+  "x_handles": [],
+  "category": "other-tech",
+  "pick": false,
+  "why": "UIBC tech and business summit with startup showcases.",
+  "price": "",
+  "sources": [
+   "Eventbrite"
+  ]
+ },
+ {
   "key": "https://buildersundays.ca/products/toronto#2026-12-06",
   "date": "2026-12-06",
   "time": "12:00 PM",
@@ -3287,6 +3896,552 @@
   "category": "startups",
   "pick": true,
   "why": "12-5 PM co-working for builders at Shopify. Spots release Wednesdays at 12 PM ET for the following Sunday. Also Dec 13, then back Jan 10; off Nov 29 (BFCM).",
+  "price": "",
+  "sources": [
+   "buildersundays.ca"
+  ]
+ },
+ {
+  "key": "https://luma.com/92p4u95n",
+  "date": "2026-12-07",
+  "time": "4:00 PM",
+  "name": "eCommerce North Cohort 11 Graduation & Social",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/92p4u95n",
+  "x_handles": [],
+  "category": "startups",
+  "pick": false,
+  "why": "eCommerce North accelerator Cohort 11 graduation and social (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/6f6fhr7o",
+  "date": "2026-12-07",
+  "time": "5:30 PM",
+  "name": "Climate x AI Symposium",
+  "venue": "Bahen Centre for Information Technology, 40 St George St, Toronto, ON M5S 2E4, Canada",
+  "url": "https://luma.com/6f6fhr7o",
+  "x_handles": [],
+  "category": "AI",
+  "pick": false,
+  "why": "Student-run Climate x AI symposium at Bahen (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/j5gvot7x",
+  "date": "2026-12-08",
+  "time": "1:30 PM",
+  "name": "Invest Together in Women's Health Finale",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/j5gvot7x",
+  "x_handles": [],
+  "category": "VC",
+  "pick": false,
+  "why": "Spring's Invest Together in Women's Health finale: top 5 ventures pitch to investors (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/revenu-9g7t",
+  "date": "2026-12-08",
+  "time": "6:00 PM",
+  "name": "Hybrid App Monetization in 2026: RevenueCat Toronto Meetup",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/revenu-9g7t",
+  "x_handles": [
+   "revenuecat"
+  ],
+  "category": "product",
+  "pick": true,
+  "why": "RevenueCat Toronto meetup on hybrid app monetization in 2026.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/o4i33x3v",
+  "date": "2026-12-08",
+  "time": "6:00 PM",
+  "name": "Mindstone Toronto December AI Meetup",
+  "venue": "St. Paul's Bloor Street, 227 Bloor St E, Toronto, ON M4W 1C8, Canada",
+  "url": "https://luma.com/o4i33x3v",
+  "x_handles": [
+   "MindstoneHQ"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "Mindstone's monthly practical-AI meetup; broad audience.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/5d67qrei",
+  "date": "2026-12-08",
+  "time": "6:00 PM",
+  "name": "Spring Winter Social | Toronto",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/5d67qrei",
+  "x_handles": [],
+  "category": "VC",
+  "pick": false,
+  "why": "Spring's annual winter social for GTA founders, investors and partners. Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/5lhxsfth",
+  "date": "2026-12-09",
+  "time": "5:30 PM",
+  "name": "AAIF Toronto: Agentic AI Night",
+  "venue": "Toronto, ON, Canada",
+  "url": "https://luma.com/5lhxsfth",
+  "x_handles": [
+   "CalumRAMurray",
+   "DaleSeo",
+   "virtualized6ix"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "Agentic AI Foundation night at Cohere's Toronto office. Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/azkxeuzn",
+  "date": "2026-12-09",
+  "time": "5:30 PM",
+  "name": "ALL Build Lab 2026 Demo Day | Real Problems, Working AI",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/azkxeuzn",
+  "x_handles": [
+   "monameeishika"
+  ],
+  "category": "AI",
+  "pick": false,
+  "why": "ALL Build Lab demo day of AI prototypes (approval required).",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/ofdpyfmw",
+  "date": "2026-12-09",
+  "time": "6:00 PM",
+  "name": "Catalysta Holiday Social — Toronto Region",
+  "venue": "Scotland Yard Pub, 56 The Esplanade, Toronto, ON M5E 1A6, Canada",
+  "url": "https://luma.com/ofdpyfmw",
+  "x_handles": [],
+  "category": "product",
+  "pick": false,
+  "why": "Catalysta holiday drinks for Toronto product leaders; no talks (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/eeae582k",
+  "date": "2026-12-10",
+  "time": "10:00 AM",
+  "name": "YSpace Holiday Social & Venture Catalyst Showcase",
+  "venue": "Markham, ON",
+  "url": "https://luma.com/eeae582k",
+  "x_handles": [],
+  "category": "startups",
+  "pick": false,
+  "why": "YSpace (York U) and Black Entrepreneurship Alliance holiday social and Venture Catalyst showcase in Markham (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/supabase-builder-day-toronto",
+  "date": "2026-12-10",
+  "time": "4:00 PM",
+  "name": "Supabase Builder Day: Toronto",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/supabase-builder-day-toronto",
+  "x_handles": [
+   "anaxtech",
+   "supabase"
+  ],
+  "category": "dev",
+  "pick": true,
+  "why": "Supabase Builder Day at Northeastern Toronto: 90-minute build session with the Supabase team.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://www.meetup.com/toronto-enterprise-devops-user-group/events/316393777",
+  "date": "2026-12-10",
+  "time": "5:30 PM",
+  "name": "How to 10x Your DevOps with AI (Without Deleting Production)",
+  "venue": "55 York St suite 300, 55 York St suite 300, Toronto",
+  "url": "https://www.meetup.com/toronto-enterprise-devops-user-group/events/316393777/",
+  "x_handles": [],
+  "category": "dev",
+  "pick": true,
+  "why": "Toronto Enterprise DevOps on keeping AI coding agents safe with DevOps basics.",
+  "price": "",
+  "sources": [
+   "Meetup"
+  ]
+ },
+ {
+  "key": "https://luma.com/vgf7679a",
+  "date": "2026-12-10",
+  "time": "6:00 PM",
+  "name": "Toronto End of The Year Celebration 2026",
+  "venue": "Toronto, ON, Canada",
+  "url": "https://luma.com/vgf7679a",
+  "x_handles": [],
+  "category": "other-tech",
+  "pick": false,
+  "why": "SOMOS Latinx in Tech year-end celebration. Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/1uw7j8qu",
+  "date": "2026-12-10",
+  "time": "6:00 PM",
+  "name": "Women Unified in Commerce: Holiday Edition",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/1uw7j8qu",
+  "x_handles": [],
+  "category": "product",
+  "pick": false,
+  "why": "Women Unified in Commerce holiday evening at Shopify's Toronto office for women in ecommerce (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/87yhnz27",
+  "date": "2026-12-10",
+  "time": "6:30 PM",
+  "name": "Tailscale Holiday Meetup Toronto",
+  "venue": "Rhythm Toronto, 141 Bathurst St Suite 101, Toronto, ON M5V 2R2, Canada",
+  "url": "https://luma.com/87yhnz27",
+  "x_handles": [],
+  "category": "dev",
+  "pick": false,
+  "why": "Tailscale community holiday meetup.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/fs6nks8e",
+  "date": "2026-12-11",
+  "time": "9:15 AM",
+  "name": "Caffeinated Innovators",
+  "venue": "Social Ventures Zone at Toronto Metropolitan University, 40 Gould St, Toronto, ON M5B 1E9, Canada",
+  "url": "https://luma.com/fs6nks8e",
+  "x_handles": [
+   "svztmu"
+  ],
+  "category": "startups",
+  "pick": false,
+  "why": "TMU Social Ventures Zone morning talk on pricing.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "eventbrite:2004248355785",
+  "date": "2026-12-11",
+  "time": "9:30 AM",
+  "name": "Google Developer Group DevFest Toronto 2026",
+  "venue": "Toronto Pavilion, 190 Railside Road, Toronto, ON M3A 1A3",
+  "url": "https://www.eventbrite.ca/e/google-developer-group-devfest-toronto-2026-tickets-2004248355785",
+  "x_handles": [],
+  "category": "dev",
+  "pick": false,
+  "why": "GDG Cloud Toronto's DevFest conference.",
+  "price": "",
+  "sources": [
+   "Eventbrite"
+  ]
+ },
+ {
+  "key": "https://luma.com/santacollider2-toronto-tech-holiday-party-2026",
+  "date": "2026-12-11",
+  "time": "7:00 PM",
+  "name": "SANTACOLLIDER 2: TORONTO TECH COMMUNITY HOLIDAY PARTY - THE SEQUEL 🎅🕶️✌️",
+  "venue": "The Kensington Room, 152 Augusta Ave, Toronto, ON M5T 2L5, Canada",
+  "url": "https://luma.com/santacollider2-toronto-tech-holiday-party-2026",
+  "x_handles": [
+   "xpraktikai",
+   "ziggzager"
+  ],
+  "category": "other-tech",
+  "pick": false,
+  "why": "SUPERCOLLIDER's Toronto tech community holiday party (approval required).",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://buildersundays.ca/products/toronto#2026-12-13",
+  "date": "2026-12-13",
+  "time": "12:00 PM",
+  "name": "Builder Sundays at Shopify",
+  "venue": "Shopify Toronto, 620 King St W (10th floor, enter off Waterloo Terrace)",
+  "url": "https://buildersundays.ca/products/toronto",
+  "x_handles": [
+   "Shopify"
+  ],
+  "category": "startups",
+  "pick": true,
+  "why": "12-5 PM co-working for builders at Shopify. Spots release Wednesdays at 12 PM ET for the following Sunday. Last 2026 date; off Dec 20, 27 and Jan 3, back Jan 10.",
+  "price": "",
+  "sources": [
+   "buildersundays.ca"
+  ]
+ },
+ {
+  "key": "https://luma.com/cn6bk0yd",
+  "date": "2026-12-14",
+  "time": "6:00 PM",
+  "name": "Red Hour - 5 to 9 Society Year-End Reception",
+  "venue": "Revery Toronto Downtown, Curio Collection by Hilton, 92 Peter St, Toronto, ON M5V 2G5, Canada",
+  "url": "https://luma.com/cn6bk0yd",
+  "x_handles": [
+   "christinesong"
+  ],
+  "category": "startups",
+  "pick": false,
+  "why": "5 to 9 Society year-end reception at Revery Toronto (approval required). Sold out at last check.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/kgxn3biz",
+  "date": "2026-12-15",
+  "time": "4:00 PM",
+  "name": "Toronto Startup Ecosystem Night",
+  "venue": "100 Adelaide St W, Toronto, ON M5H 1S3, Canada",
+  "url": "https://luma.com/kgxn3biz",
+  "x_handles": [],
+  "category": "startups",
+  "pick": false,
+  "why": "ID8 Ventures startup ecosystem night at EY with founders, investors and incubators (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/q8dfiuup",
+  "date": "2026-12-15",
+  "time": "5:30 PM",
+  "name": "TrueNorthCTO Holiday Mixer (Toronto)",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/q8dfiuup",
+  "x_handles": [],
+  "category": "other-tech",
+  "pick": false,
+  "why": "TrueNorthCTO holiday mixer.",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/kzrgy9fz",
+  "date": "2026-12-15",
+  "time": "6:00 PM",
+  "name": "MakersLounge Meetup #14: VideoClaw Night",
+  "venue": "229 Niagara St, Toronto, ON M6J 2L5, Canada",
+  "url": "https://luma.com/kzrgy9fz",
+  "x_handles": [
+   "robrt_mill"
+  ],
+  "category": "AI",
+  "pick": false,
+  "why": "MakersLounge hands-on AI video build night with VideoClaw (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://www.meetup.com/sddtoronto/events/315727904",
+  "date": "2026-12-15",
+  "time": "6:30 PM",
+  "name": "💌 Postmarked: 2026",
+  "venue": "Duke of York, 39 Prince Arthur Ave, Toronto",
+  "url": "https://www.meetup.com/sddtoronto/events/315727904/",
+  "x_handles": [],
+  "category": "design",
+  "pick": false,
+  "why": "Service Design Drinks year-end social ($5).",
+  "price": "5.0 CAD",
+  "sources": [
+   "Meetup"
+  ]
+ },
+ {
+  "key": "https://luma.com/itmsnyh9",
+  "date": "2026-12-16",
+  "time": "5:00 PM",
+  "name": "Atolio's Holiday Passport: An Evening in Toronto's Distillery District",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/itmsnyh9",
+  "x_handles": [
+   "atolio"
+  ],
+  "category": "AI",
+  "pick": false,
+  "why": "Atolio holiday evening in the Distillery District (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/techtank-gamma-ai-holiday-event",
+  "date": "2026-12-16",
+  "time": "6:00 PM",
+  "name": "Slide Deck The Halls: Your 2026 in Slides",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/techtank-gamma-ai-holiday-event",
+  "x_handles": [],
+  "category": "AI",
+  "pick": true,
+  "why": "TechTank x Gamma holiday night: present your 2026 in slides (approval required).",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/8g2zoue5",
+  "date": "2026-12-16",
+  "time": "6:30 PM",
+  "name": "Intel Developers' Meetup Toronto: Agents in Production",
+  "venue": "TIFF Lightbox, 350 King St W, Toronto, ON M5V 3X5, Canada",
+  "url": "https://luma.com/8g2zoue5",
+  "x_handles": [
+   "TorontoAIMeetup"
+  ],
+  "category": "AI",
+  "pick": true,
+  "why": "TorontoAI x Intel developer meetup on what actually works for AI agents in production, at TIFF Lightbox (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/tq63byxn",
+  "date": "2026-12-17",
+  "time": "5:30 PM",
+  "name": "End of the Year Gala",
+  "venue": "375 Queen St W, Toronto, ON M5V 2A5, Canada",
+  "url": "https://luma.com/tq63byxn",
+  "x_handles": [
+   "GlobalStartupsA"
+  ],
+  "category": "startups",
+  "pick": false,
+  "why": "Global Startups year-end gala.",
+  "price": "",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/holekiwg",
+  "date": "2026-12-19",
+  "time": "9:00 AM",
+  "name": "Enterprise AI Summit Toronto 2026",
+  "venue": "Metro Toronto Convention Centre, 255 Front St W, Toronto, ON M5V 2W6, Canada",
+  "url": "https://luma.com/holekiwg",
+  "x_handles": [],
+  "category": "AI",
+  "pick": false,
+  "why": "Free Enterprise AI summit at the Metro Toronto Convention Centre.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/TorontoTechCoffee2026Dec19",
+  "date": "2026-12-19",
+  "time": "9:00 AM",
+  "name": "Toronto Tech Community Coffee Meetup",
+  "venue": "10 DEAN | Waverley, The Lobby Of The Waverley, Apartment Bldg, 484 Spadina Ave., Toronto, ON M5S 0E4, Canada",
+  "url": "https://luma.com/TorontoTechCoffee2026Dec19",
+  "x_handles": [],
+  "category": "other-tech",
+  "pick": false,
+  "why": "Monthly Saturday coffee meetup for the tech community.",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://luma.com/764wucsf",
+  "date": "2026-12-31",
+  "time": "5:30 PM",
+  "name": "Grok Bot Hackathon Toronto - December",
+  "venue": "Toronto, ON",
+  "url": "https://luma.com/764wucsf",
+  "x_handles": [
+   "jiaminghuang99"
+  ],
+  "category": "AI",
+  "pick": false,
+  "why": "Monthly Grok Bot hackathon meetup at 800 Bay; bring a laptop (approval required).",
+  "price": "Free",
+  "sources": [
+   "Luma"
+  ]
+ },
+ {
+  "key": "https://buildersundays.ca/products/toronto#2027-01-10",
+  "date": "2027-01-10",
+  "time": "12:00 PM",
+  "name": "Builder Sundays at Shopify",
+  "venue": "Shopify Toronto, 620 King St W (10th floor, enter off Waterloo Terrace)",
+  "url": "https://buildersundays.ca/products/toronto",
+  "x_handles": [
+   "Shopify"
+  ],
+  "category": "startups",
+  "pick": true,
+  "why": "12-5 PM co-working for builders at Shopify. Spots release Wednesdays at 12 PM ET for the following Sunday. First 2027 date after the holiday break (off Dec 20, 27 and Jan 3).",
   "price": "",
   "sources": [
    "buildersundays.ca"
