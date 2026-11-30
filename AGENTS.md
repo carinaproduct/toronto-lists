@@ -113,7 +113,7 @@ Then one post per event in date order: `Mon Oct 26, 5:30 PM` / event name / venu
 |---|---|---|
 | Luma | `api.lu.ma/discover/get-paginated-events?latitude=43.6532&longitude=-79.3832` (paginate), calendar items via `api.lu.ma/calendar/get-items?calendar_api_id=cal-...&period=future`, one event via `api.lu.ma/url?url=<slug>` | No login. The search API needs a signed-in user, so it isn't used. The location feed plus the watched calendars found 96% of hand-researched events |
 | Eventbrite | `https://www.eventbrite.ca/d/canada--toronto/<keyword>/?page=N`, data in `window.__SERVER_DATA__` | Very noisy; most results are not tech |
-| Meetup | `POST https://www.meetup.com/gql2` (`eventSearch` with a non-empty `query`; `groupByUrlname` for watched groups) | **Returning 403 on every request as of Nov 30, 2026.** Needs a fix or a different route |
+| Meetup | `POST https://www.meetup.com/gql2` (`eventSearch` with a non-empty `query`; `groupByUrlname` for watched groups) | **Off by default.** Meetup has refused every automated request since Nov 2026, so `collect.py` skips it unless run with `--meetup`. Don't try to get around the block (for example by faking a browser). The approved route is Meetup's official API, which needs a Meetup Pro key. Until then, check key groups in `meetup_groups.txt` by hand when it matters |
 | Builder Sundays | `https://buildersundays.ca/products/toronto.json`, dates in `body_html` | Toronto: Shopify, 620 King St W, 10th floor, 12-5 PM. Spots release Wednesdays 12 PM ET |
 | Checked by hand | brainstation.io/events, eventstoronto.ca, marsdd.com/events, cohere.com/events, plus a web search | The collector can't reach these |
 
@@ -132,6 +132,6 @@ Then one post per event in date order: `Mon Oct 26, 5:30 PM` / event name / venu
 
 ## Known issues (as of Nov 30, 2026)
 
-1. **The scheduled refresh can't push to GitHub.** The Claude scheduled task was created without this repository attached, so its pushes are refused. It still updates the events page, but `main` (and the public `events.json` the Grok bot reads) has not changed since Oct 24. Fix: recreate the scheduled task in claude.ai with `carinaproduct/toronto-lists` selected as a repository and with push access.
-2. **Meetup blocks the collector** (403). Meetup events are missing until that's fixed.
+1. **The scheduled refresh can't push to GitHub.** The Claude scheduled task was created without this repository attached, so its pushes are refused. It still updates the events page, but its changes to `events.json` don't reach `main`. The Nov 30 refresh was copied into `main` by hand from the events page; earlier November runs were lost. Fix: recreate the scheduled task in claude.ai with `carinaproduct/toronto-lists` selected as a repository and with push access.
+2. **Meetup blocks automated requests** (403), so the collector skips it. Meetup-only events are missing unless checked by hand or until there's an official API key.
 3. **Late-window coverage is thin.** Events more than four weeks out are often not posted yet, so each Monday adds a lot.
