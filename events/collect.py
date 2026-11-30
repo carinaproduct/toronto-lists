@@ -6,7 +6,7 @@ Sources (all public, no login):
   - Luma location feed around downtown Toronto (all, tech and AI categories),
     then each event's detail record for venue, hosts and ticket info.
   - Eventbrite Toronto browse pages for a set of tech keywords.
-  - Meetup GraphQL event search around Toronto.
+  - Meetup GraphQL event search around Toronto (off by default: Meetup blocks it; see --meetup).
   - Shopify Builder Sundays (Toronto) dates from buildersundays.ca.
 
 The output is unfiltered: deciding what is tech-relevant and worth going to is
@@ -364,11 +364,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=42)
     ap.add_argument("--out", default="events/candidates.json")
+    ap.add_argument("--meetup", action="store_true", help="also query Meetup (currently blocked)")
     a = ap.parse_args()
     start = datetime.now(TZ).date()
     end = start + timedelta(days=a.days)
     rows = []
-    for fn in (builder_sundays, luma, eventbrite, meetup):
+    # Meetup refuses automated requests (403 since Nov 2026), so it is off until there is
+    # an approved route (Meetup's official API needs a Meetup Pro key). Pass --meetup to try it.
+    sources = (builder_sundays, luma, eventbrite) + ((meetup,) if a.meetup else ())
+    for fn in sources:
         try:
             rows += fn(start, end)
         except Exception as e:  # one broken source should not sink the run
