@@ -22,6 +22,8 @@
     .event .feedback { background: var(--page); border-radius: 4px; padding: 6px 10px; margin-top: 8px; font-size: 15px; }
     textarea#thread { min-height: 280px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; }
     h2 { font-size: 20px; margin: 32px 0 10px; }
+    .event .dup { color: #9a5b00; }
+    .note { background: #fff6e5; color: #6b4300; border-radius: 6px; padding: 10px 12px; margin: 0 0 14px; font-size: 15px; }
     [hidden] { display: none !important; }
   </style>
 </head>
@@ -43,6 +45,7 @@
         <button type="button" class="secondary" id="next" aria-label="Next week">→</button>
       </div>
       <p class="status" id="status"></p>
+      <p class="note" id="bot-note" hidden>You're signed in with the bot token, so submitters' contact details and feedback are hidden. Sign in with the admin password to see them.</p>
       <div id="events"></div>
 
       <h2>Thread draft</h2>
@@ -62,6 +65,7 @@
     var token = '';
     var monday = startOfWeek(todayInToronto());
     var submissions = [];
+    var botView = false;
 
     try { token = sessionStorage.getItem('adminToken') || ''; } catch (e) {}
     document.getElementById('token').value = token;
@@ -107,6 +111,49 @@
         .join(' ');
     }
 
+    // Same event, same link: drop tracking parameters, fragments and trailing slashes.
+    function canonicalLink(url) {
+      try {
+        var u = new URL(url);
+        return (u.host.toLowerCase().replace(/^www\./, '') + u.pathname.replace(/\/+$/, '')).toLowerCase();
+      } catch (e) { return String(url).trim().toLowerCase(); }
+    }
+
+    function cleanLink(url) {
+      try { var u = new URL(url); u.search = ''; u.hash = ''; return u.toString().replace(/\/$/, ''); }
+      catch (e) { return url; }
+    }
+
+    // Submissions for the same date and link are one event submitted more than once.
+    function mergeDuplicates(list) {
+      var groups = {}, order = [];
+      list.forEach(function (s) {
+        var k = s.eventDate + '|' + canonicalLink(s.registrationLink);
+        if (!groups[k]) { groups[k] = []; order.push(k); }
+        groups[k].push(s);
+      });
+      return order.map(function (k) {
+        var g = groups[k];
+        var names = uniq(g.map(function (s) { return s.eventName.trim(); }));
+        names.sort(function (a, b) { return b.length - a.length; }); // most descriptive name first
+        return {
+          eventDate: g[0].eventDate,
+          eventName: names[0],
+          otherNames: names.slice(1),
+          registrationLink: cleanLink(g[0].registrationLink),
+          handles: uniq(g.map(function (s) { return formatHandles(s.handles); }).join(' ').split(' ').filter(Boolean)).join(' '),
+          contacts: uniq(g.map(function (s) { return s.contact; }).filter(Boolean)),
+          feedback: uniq(g.map(function (s) { return s.feedback; }).filter(Boolean)),
+          count: g.length,
+        };
+      });
+    }
+
+    function uniq(arr) {
+      var seen = {};
+      return arr.filter(function (x) { var k = String(x).toLowerCase(); if (seen[k]) return false; seen[k] = true; return true; });
+    }
+
     function load() {
       var from = monday, to = addDays(monday, 6);
       var status = document.getElementById('status');
@@ -122,9 +169,15 @@
         .then(function (body) {
           document.getElementById('login-error').textContent = '';
           document.getElementById('app').hidden = false;
-          submissions = body.submissions;
+          var raw = body.submissions;
+          submissions = mergeDuplicates(raw);
+          // The bot token never returns contact or feedback, so their absence means bot-token login.
+          botView = raw.length > 0 && !raw.some(function (s) { return 'contact' in s; });
+          document.getElementById('bot-note').hidden = !botView;
+          var dupes = raw.length - submissions.length;
           status.textContent = submissions.length
-            ? submissions.length + ' submission' + (submissions.length === 1 ? '' : 's') + ' for this week.'
+            ? submissions.length + ' event' + (submissions.length === 1 ? '' : 's') + ' this week' +
+              (dupes ? ' (' + dupes + ' duplicate submission' + (dupes === 1 ? '' : 's') + ' merged).' : '.')
             : 'No submissions for this week yet.';
           renderEvents();
           renderThread();
@@ -148,11 +201,15 @@
         box.addEventListener('change', renderThread);
         var body = document.createElement('div');
         addLine(body, 'name', fmt(s.eventDate, { weekday: 'short', month: 'short', day: 'numeric' }) + ' · ' + s.eventName);
+        if (s.count > 1) {
+          addLine(body, 'meta dup', 'Submitted ' + s.count + ' times' + (s.otherNames.length ? ', also as: ' + s.otherNames.join('; ') : ''));
+        }
         var link = document.createElement('a');
         link.href = s.registrationLink; link.target = '_blank'; link.rel = 'noopener'; link.textContent = s.registrationLink;
         var linkLine = addLine(body, 'meta', ''); linkLine.appendChild(link);
-        addLine(body, 'meta', 'Organizers: ' + s.handles + ' · Contact: ' + s.contact);
-        if (s.feedback) addLine(body, 'feedback', 'Feedback: ' + s.feedback);
+        addLine(body, 'meta', 'Organizers: ' + (s.handles || 'none given'));
+        if (s.contacts.length) addLine(body, 'meta', 'Contact: ' + s.contacts.join(', '));
+        s.feedback.forEach(function (f) { addLine(body, 'feedback', 'Feedback: ' + f); });
         row.appendChild(box); row.appendChild(body);
         list.appendChild(row);
       });
@@ -169,7 +226,7 @@
       var picked = Array.prototype.map.call(document.querySelectorAll('#events input:checked'), function (box) { return submissions[box.dataset.index]; });
       var posts = ['Toronto tech events this week (' + weekLabel(monday, addDays(monday, 6)) + ') 🧵\n\nSubmit yours for next week: ' + location.origin];
       picked.forEach(function (s) {
-        var handles = formatHandles(s.handles);
+        var handles = s.handles;
         posts.push(
           fmt(s.eventDate, { weekday: 'short', month: 'short', day: 'numeric' }) + ': ' + s.eventName +
           (handles ? '\nby ' + handles : '') + '\n' + s.registrationLink

@@ -70,6 +70,8 @@ vercel.json        outputDirectory "public", cleanUrls
 **Form submission** (one private blob at `submissions/<eventDate>/<timestamp>-<id>.json`):
 `id, submittedAt, contact, eventDate (YYYY-MM-DD), eventName, registrationLink, handles, feedback`.
 `contact` (email or X handle) and `feedback` are **private**. Never post them or commit them.
+The form also has a hidden `website` field that people never see. It traps spam bots: a submission with `website` filled in is silently discarded and never stored. There is no description field.
+The same event can be submitted more than once, sometimes under different names. Treat submissions with the same `eventDate` and the same link (ignoring query strings) as one event; `/admin` merges them and shows "Submitted N times". Builder Sundays has one submission per Sunday on purpose.
 
 **`GET /api/submissions?from=YYYY-MM-DD&to=YYYY-MM-DD`** with `Authorization: Bearer <token>`:
 - `ADMIN_TOKEN` returns full submissions. It is for Carina and `/admin` only.
