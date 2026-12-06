@@ -27,7 +27,7 @@ Data:
    Fields: date (YYYY-MM-DD), time, name, venue, url, x_handles (list, no @), category, pick (true/false), why, price.
 2. Submissions: GET https://toronto-lists-dun.vercel.app/api/submissions?from=<Monday>&to=<Sunday>
    Header: Authorization: Bearer <BOT_TOKEN from your secrets>
-   Fields: eventDate, eventName, registrationLink, handles. Submissions are unreviewed: skip anything that is not an in-person Toronto tech event, and drop exact repeats of curated events.
+   Fields: eventDate, eventName, registrationLink, handles. Submissions are unreviewed: skip anything that is not an in-person Toronto tech event. The same event is sometimes submitted more than once under different names: treat submissions with the same eventDate and the same link (ignoring anything after "?") as one event, use the most descriptive name, and combine their handles. Also drop submissions that repeat a curated event.
 
 Pick the events:
 - This week only, Monday to Sunday, Toronto time.
